@@ -1,0 +1,150 @@
+/**
+ * LearnPress Custom Enhancer — Stylesheet
+ * Version: 1.0.0
+ */
+
+/* ============================================================
+   NOTIFICATION BAR
+   ============================================================ */
+.lpc-bar {
+    width: 100%;
+    padding: 10px 20px;
+    text-align: center;
+    font-size: 0.92rem;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-weight: 500;
+    position: relative;
+    z-index: 9999;
+    box-sizing: border-box;
+    letter-spacing: 0.01em;
+}
+
+/* Đã đăng nhập → màu xanh lá nhẹ */
+.lpc-bar--logged-in {
+    background-color: #E8F5E9;
+    color: #1B5E20;
+    border-bottom: 2px solid #A5D6A7;
+}
+
+/* Chưa đăng nhập → màu cam nhẹ */
+.lpc-bar--guest {
+    background-color: #FFF3E0;
+    color: #E65100;
+    border-bottom: 2px solid #FFCC80;
+}
+
+.lpc-bar a {
+    color: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.lpc-bar a:hover {
+    opacity: 0.8;
+}
+
+/* ============================================================
+   SHORTCODE: lp_course_info
+   ============================================================ */
+.lpc-course-info {
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin: 24px 0;
+    background: #fafafa;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.lpc-course-info__title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #1e3a5f;
+    margin: 0 0 16px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e3f2fd;
+}
+
+.lpc-course-info__grid {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-bottom: 14px;
+}
+
+.lpc-course-info__item {
+    flex: 1 1 100px;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 16px 12px;
+    border: 1px solid #e8eaf6;
+    min-width: 90px;
+}
+
+.lpc-course-info__icon {
+    display: block;
+    font-size: 1.8rem;
+    margin-bottom: 6px;
+    line-height: 1;
+}
+
+.lpc-course-info__value {
+    display: block;
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #1e3a5f;
+    line-height: 1.2;
+    margin-bottom: 4px;
+}
+
+.lpc-course-info__label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #78909c;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Status colors */
+.lpc-status--completed  { color: #2E7D32 !important; }
+.lpc-status--enrolled   { color: #1565C0 !important; }
+.lpc-status--finished   { color: #E65100 !important; }
+.lpc-status--not-enrolled { color: #757575 !important; }
+.lpc-status--guest      { color: #9E9E9E !important; }
+
+.lpc-course-info__footer {
+    text-align: right;
+    font-size: 0.8rem;
+    margin: 0;
+    padding-top: 8px;
+    border-top: 1px solid #eceff1;
+}
+
+.lpc-course-info__footer a {
+    color: #1976d2;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.lpc-course-info__footer a:hover {
+    text-decoration: underline;
+}
+
+/* Error message */
+.lpc-error {
+    color: #c62828;
+    background: #ffebee;
+    padding: 10px 16px;
+    border-left: 4px solid #ef9a9a;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+/* Responsive */
+@media screen and (max-width: 480px) {
+    .lpc-course-info__grid { flex-direction: column; }
+    .lpc-course-info__value { font-size: 1.2rem; }
+}
